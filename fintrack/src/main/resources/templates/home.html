@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FinTrack | Personal Finance Manager</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-950 text-slate-100">
+
+<!-- NAVBAR -->
+<header class="border-b border-slate-800">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+
+        <a href="/" class="text-2xl font-bold tracking-tight text-emerald-400">
+            FinTrack
+        </a>
+
+        <div class="flex items-center gap-4">
+
+            <a href="/login"
+               class="text-sm font-medium text-slate-300 transition hover:text-white">
+                Login
+            </a>
+
+            <a href="/signup"
+               class="rounded-lg bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">
+                Create Account
+            </a>
+
+        </div>
+
+    </nav>
+</header>
+
+
+<!-- HERO SECTION -->
+<main>
+
+    <section class="mx-auto grid min-h-[650px] max-w-7xl items-center gap-16 px-6 py-20 lg:grid-cols-2">
+
+        <!-- LEFT SIDE -->
+
+        <div>
+
+            <div class="mb-6 inline-flex rounded-full border border-emerald-500/30 bg-emerald-500/10 px-4 py-2 text-sm text-emerald-400">
+                Simple. Secure. Personal Finance Management.
+            </div>
+
+            <h1 class="max-w-2xl text-5xl font-bold leading-tight tracking-tight md:text-6xl">
+
+                Take control of your
+
+                <span class="text-emerald-400">
+                    financial future.
+                </span>
+
+            </h1>
+
+            <p class="mt-6 max-w-xl text-lg leading-8 text-slate-400">
+
+                Track your income, expenses, budgets, financial accounts,
+                recurring payments and savings goals from one simple dashboard.
+
+            </p>
+
+            <div class="mt-10 flex flex-wrap gap-4">
+
+                <a href="/signup"
+                   class="rounded-lg bg-emerald-500 px-7 py-3.5 font-semibold text-slate-950 transition hover:bg-emerald-400">
+
+                    Start Tracking Free
+
+                </a>
+
+                <a href="#features"
+                   class="rounded-lg border border-slate-700 px-7 py-3.5 font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-900">
+
+                    Explore Features
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- DASHBOARD PREVIEW -->
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-900 p-6 shadow-2xl">
+
+            <div class="mb-6 flex items-center justify-between">
+
+                <div>
+
+                    <p class="text-sm text-slate-400">
+                        Total Balance
+                    </p>
+
+                    <p class="mt-1 text-3xl font-bold">
+                        ₹1,84,250
+                    </p>
+
+                </div>
+
+                <div class="rounded-lg bg-emerald-500/10 px-3 py-2 text-sm text-emerald-400">
+                    +12.5%
+                </div>
+
+            </div>
+
+
+            <div class="grid gap-4 sm:grid-cols-2">
+
+                <div class="rounded-xl bg-slate-800 p-5">
+
+                    <p class="text-sm text-slate-400">
+                        Monthly Income
+                    </p>
+
+                    <p class="mt-2 text-xl font-semibold text-emerald-400">
+                        ₹85,000
+                    </p>
+
+                </div>
+
+
+                <div class="rounded-xl bg-slate-800 p-5">
+
+                    <p class="text-sm text-slate-400">
+                        Monthly Expenses
+                    </p>
+
+                    <p class="mt-2 text-xl font-semibold text-rose-400">
+                        ₹42,750
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="mt-4 rounded-xl bg-slate-800 p-5">
+
+                <div class="mb-3 flex justify-between">
+
+                    <p class="font-medium">
+                        Monthly Budget
+                    </p>
+
+                    <p class="text-sm text-slate-400">
+                        ₹42,750 / ₹60,000
+                    </p>
+
+                </div>
+
+                <div class="h-2 overflow-hidden rounded-full bg-slate-700">
+
+                    <div class="h-full w-[71%] rounded-full bg-emerald-500">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="mt-4 rounded-xl bg-slate-800 p-5">
+
+                <p class="mb-4 font-medium">
+                    Recent Transactions
+                </p>
+
+
+                <div class="space-y-4">
+
+                    <div class="flex items-center justify-between">
+
+                        <div>
+
+                            <p class="font-medium">
+                                Grocery Shopping
+                            </p>
+
+                            <p class="text-sm text-slate-500">
+                                Food & Groceries
+                            </p>
+
+                        </div>
+
+                        <span class="font-medium text-rose-400">
+                            - ₹2,450
+                        </span>
+
+                    </div>
+
+
+                    <div class="flex items-center justify-between">
+
+                        <div>
+
+                            <p class="font-medium">
+                                Monthly Salary
+                            </p>
+
+                            <p class="text-sm text-slate-500">
+                                Income
+                            </p>
+
+                        </div>
+
+                        <span class="font-medium text-emerald-400">
+                            + ₹85,000
+                        </span>
+
+                    </div>
+
+
+                    <div class="flex items-center justify-between">
+
+                        <div>
+
+                            <p class="font-medium">
+                                Netflix Subscription
+                            </p>
+
+                            <p class="text-sm text-slate-500">
+                                Entertainment
+                            </p>
+
+                        </div>
+
+                        <span class="font-medium text-rose-400">
+                            - ₹649
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+
+    <section id="features"
+             class="border-t border-slate-800 bg-slate-900/50">
+
+        <div class="mx-auto max-w-7xl px-6 py-24">
+
+            <div class="mx-auto max-w-2xl text-center">
+
+                <h2 class="text-3xl font-bold md:text-4xl">
+                    Everything you need to manage your money
+                </h2>
+
+                <p class="mt-4 text-slate-400">
+                    Understand where your money goes, control your spending,
+                    and work towards your financial goals.
+                </p>
+
+            </div>
+
+
+            <div class="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+                <div class="rounded-xl border border-slate-800 bg-slate-900 p-7">
+
+                    <h3 class="text-xl font-semibold">
+                        Track Transactions
+                    </h3>
+
+                    <p class="mt-3 leading-7 text-slate-400">
+                        Record income, expenses, refunds and account transfers
+                        while maintaining a complete transaction history.
+                    </p>
+
+                </div>
+
+
+                <div class="rounded-xl border border-slate-800 bg-slate-900 p-7">
+
+                    <h3 class="text-xl font-semibold">
+                        Manage Budgets
+                    </h3>
+
+                    <p class="mt-3 leading-7 text-slate-400">
+                        Create monthly and category budgets and receive warnings
+                        when your spending approaches your limits.
+                    </p>
+
+                </div>
+
+
+                <div class="rounded-xl border border-slate-800 bg-slate-900 p-7">
+
+                    <h3 class="text-xl font-semibold">
+                        Financial Accounts
+                    </h3>
+
+                    <p class="mt-3 leading-7 text-slate-400">
+                        Manage bank accounts, wallets, credit cards and other
+                        financial accounts from one dashboard.
+                    </p>
+
+                </div>
+
+
+                <div class="rounded-xl border border-slate-800 bg-slate-900 p-7">
+
+                    <h3 class="text-xl font-semibold">
+                        Recurring Payments
+                    </h3>
+
+                    <p class="mt-3 leading-7 text-slate-400">
+                        Automatically track salaries, rent, subscriptions,
+                        EMIs and other recurring transactions.
+                    </p>
+
+                </div>
+
+
+                <div class="rounded-xl border border-slate-800 bg-slate-900 p-7">
+
+                    <h3 class="text-xl font-semibold">
+                        Savings Goals
+                    </h3>
+
+                    <p class="mt-3 leading-7 text-slate-400">
+                        Create savings goals and monitor your progress towards
+                        emergency funds, purchases and investments.
+                    </p>
+
+                </div>
+
+
+                <div class="rounded-xl border border-slate-800 bg-slate-900 p-7">
+
+                    <h3 class="text-xl font-semibold">
+                        Financial Insights
+                    </h3>
+
+                    <p class="mt-3 leading-7 text-slate-400">
+                        Visualize income, spending patterns, budget utilization
+                        and savings performance through useful reports.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+
+    <section class="border-t border-slate-800">
+
+        <div class="mx-auto max-w-4xl px-6 py-24 text-center">
+
+            <h2 class="text-3xl font-bold md:text-4xl">
+                Start building better financial habits.
+            </h2>
+
+            <p class="mx-auto mt-5 max-w-xl text-slate-400">
+                Create your FinTrack account and start managing your personal
+                finances from one place.
+            </p>
+
+            <a href="/signup"
+               class="mt-8 inline-block rounded-lg bg-emerald-500 px-8 py-3.5 font-semibold text-slate-950 transition hover:bg-emerald-400">
+
+                Create Your Account
+
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="border-t border-slate-800">
+
+    <div class="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-8 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+
+        <p>
+            © 2026 FinTrack. Personal Finance Management System.
+        </p>
+
+        <p>
+            Built with Spring Boot, Thymeleaf and MongoDB.
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
